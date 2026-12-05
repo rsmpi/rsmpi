@@ -232,8 +232,8 @@ impl CartesianCommunicator {
         for (i, coord) in coords.iter().enumerate() {
             if !layout.periods[i] {
                 assert!(
-                    *coord > 0,
-                    "The non-periodic coordinate (coords[{}] = {}) must be greater than 0.",
+                    *coord >= 0,
+                    "The non-periodic coordinate (coords[{}] = {}) must not be negative.",
                     i,
                     *coord
                 );
