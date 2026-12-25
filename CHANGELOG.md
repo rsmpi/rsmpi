@@ -1,5 +1,9 @@
 # RSMPI Release Notes
 
+## `main` branch
+
+**MSRV:** 1.81
+
 ## 0.8.2 (2026-07-09)
 
 **MSRV:** 1.78

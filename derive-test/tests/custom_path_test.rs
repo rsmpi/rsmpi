@@ -14,4 +14,9 @@ fn derive_custom_path() {
     struct Particle {
         position: [f64; 3],
     }
+
+    // Show that it's enstantiable
+    let _p = Particle {
+        position: [1.0, 2.0, 3.0],
+    };
 }

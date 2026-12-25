@@ -17,4 +17,12 @@ fn derive_equivalence() {
         // Size is a {number}
         field: [usize; 7],
     }
+
+    // Show that type can be constructed
+    let _a = ArrayWrapper {
+        field: [0., 1., 2., 3., 4., 5., 6.],
+    };
+    let _a2 = ArrayWrapper2 {
+        field: [0, 1, 2, 3, 4, 5, 6],
+    };
 }
