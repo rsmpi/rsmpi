@@ -7,7 +7,6 @@ authors = [
   "Jed Brown <jed@jedbrown.org>",
 ]
 description = "Message Passing Interface bindings for Rust"
-homepage = "https://github.com/rsmpi/rsmpi"
 repository = "https://github.com/rsmpi/rsmpi"
 documentation = "https://docs.rs/mpi"
 readme = "README.md"

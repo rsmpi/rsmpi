@@ -7,7 +7,6 @@ authors = [
     "Jed Brown <jed@jedbrown.org>",
 ]
 description = "Probes the system for an installation of an MPI library"
-homepage = "https://github.com/rsmpi/rsmpi"
 repository = "https://github.com/rsmpi/rsmpi"
 categories = [ "development-tools::build-utils" ]
 license = "MIT OR Apache-2.0"
