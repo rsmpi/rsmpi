@@ -35,7 +35,7 @@ jobs:
             rust: stable
             mpi_package: open-mpi
             cargo_flags: --all-features
-          - os: ubuntu-latest
+          - os: ubuntu-24.04
             rust: stable
             mpi_package: libopenmpi-dev
             cargo_flags: --all-features
