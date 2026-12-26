@@ -6,7 +6,6 @@ authors = [
     "Andrew Gaspar <andrew.gaspar@outlook.com>"
 ]
 description = "Message Passing Interface bindings for Rust"
-homepage = "https://github.com/rsmpi/rsmpi"
 repository = "https://github.com/rsmpi/rsmpi"
 documentation = "https://docs.rs/mpi"
 keywords = [ "message-passing", "parallel" ]
@@ -19,8 +18,8 @@ links = "mpi"
 [dependencies]
 
 [build-dependencies]
-cc = "1.2.66"
-bindgen = { version = "0.72", default-features = false, features = ["runtime"] }
+cc = "1.15.0"
+bindgen = { version = "0.73", default-features = false, features = ["runtime"] }
 build-probe-mpi = { path = "../build-probe-mpi", version = "0.1.6" }
 
 [package.metadata.release]

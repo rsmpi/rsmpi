@@ -7,7 +7,6 @@ authors = [
     "Jed Brown <jed@jedbrown.org>",
 ]
 description = "Probes the system for an installation of an MPI library"
-homepage = "https://github.com/rsmpi/rsmpi"
 repository = "https://github.com/rsmpi/rsmpi"
 categories = [ "development-tools::build-utils" ]
 license = "MIT OR Apache-2.0"
@@ -18,7 +17,7 @@ rust-version = "1.65"
 shell-words = "1.1.1"
 
 [target.'cfg(unix)'.dependencies]
-pkg-config = "0.3.33"
+pkg-config = "0.3.34"
 
 [package.metadata.release]
 tag-name = "{{crate_name}}-{{version}}"

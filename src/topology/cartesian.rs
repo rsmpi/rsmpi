@@ -232,19 +232,11 @@ impl CartesianCommunicator {
         for (i, coord) in coords.iter().enumerate() {
             if !layout.periods[i] {
                 assert!(
-                    *coord > 0,
-                    "The non-periodic coordinate (coords[{}] = {}) must be greater than 0.",
-                    i,
-                    *coord
-                );
-                assert!(
-                    *coord <= layout.dims[i],
-                    "The non-period coordinate (coords[{}] = {}) must be within the bounds of the \
-                     CartesianCoordinator (dims[{}] = {})",
+                    0 <= *coord && *coord < layout.dims[i],
+                    "The non-periodic coordinate (coords[{}] = {}) must be in range [0, {}) of CartesianCommunicator.",
                     i,
                     *coord,
-                    i,
-                    layout.dims[i]
+                    layout.dims[i],
                 );
             }
         }

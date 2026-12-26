@@ -227,7 +227,7 @@ impl InterCommunicator {
     ///
     /// 6.6.1, See MPI_Comm_remote_size
     pub fn remote_size(&self) -> Rank {
-        let mut size = Rank::min_value();
+        let mut size = Rank::MIN;
         unsafe {
             ffi::MPI_Comm_remote_size(self.as_raw(), &mut size);
         }
@@ -1316,7 +1316,7 @@ impl From<c_int> for GroupRelation {
 }
 
 unsafe fn comm_is_inter(raw_comm: MPI_Comm) -> bool {
-    let mut flag = c_int::min_value();
+    let mut flag = c_int::MIN;
     unsafe {
         ffi::MPI_Comm_test_inter(raw_comm, &mut flag);
     }
