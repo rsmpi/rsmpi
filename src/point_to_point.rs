@@ -15,7 +15,6 @@ use std::{
     alloc::{self, Layout},
     fmt,
     mem::{transmute, MaybeUninit},
-    ptr,
 };
 
 use conv::ConvUtil;
@@ -1407,7 +1406,7 @@ where
         if status.count(T::equivalent_datatype()) == 0 {
             panic!("Received an empty message into a ReceiveFuture.");
         }
-        unsafe { (ptr::read(self.val), status) }
+        unsafe { (*Box::from_raw(self.val), status) }
     }
 
     /// Check whether the receive operation has finished.
@@ -1420,7 +1419,7 @@ where
                 if status.count(T::equivalent_datatype()) == 0 {
                     panic!("Received an empty message into a ReceiveFuture.");
                 }
-                unsafe { Ok((ptr::read(self.val), status)) }
+                unsafe { Ok((*Box::from_raw(self.val), status)) }
             }
             Err(request) => {
                 self.req = request;
